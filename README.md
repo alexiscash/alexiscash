@@ -4,7 +4,7 @@ I'm a bilingual (**English / Spanish**) Software Engineering student and Technic
 
 - 🔭 **Currently:** Completing my **B.S. in Software Engineering (C# Track)** at Western Governors University *(Expected Mar 2027)* while building backend tools and taking on remote technical support & SQL/development contracts.
 - 💼 **Background:** Experienced maintaining custom **C# / ASP.NET Core** ERP applications, working with **PostgreSQL / SQL Server**, and independently troubleshooting hardware/software systems across live customer environments.
-- 📦 **Featured Open-Source Project:** Creator and maintainer of **[knex-base](https://github.com)** — an ActiveRecord-inspired ORM wrapper for Knex.js supporting SQLite and PostgreSQL with full Jest test coverage, published on **[npm](https://npmjs.com)**.
+- 📦 **Featured Open-Source Project:** Creator and maintainer of **[knex-base](https://github.com/alexiscash/knex-base)** — an ActiveRecord-inspired ORM wrapper for Knex.js supporting SQLite and PostgreSQL with full Jest test coverage, published on **[npm]([https://npmjs.com](https://www.npmjs.com/package/knex-base))**.
 
 ---
 
